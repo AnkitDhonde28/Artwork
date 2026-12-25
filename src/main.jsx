@@ -20,9 +20,6 @@ const starterArt = [
   { id:'a5', title:'Together, Always', category:'Portraits & studies', image:'/artworks/family-portrait.webp', description:'A family portrait study in pencil.' },
   { id:'a6', title:'Divine Expressions', category:'Traditional & devotional', image:'/artworks/ganesha-watercolor.webp', description:'An expressive interpretation of a beloved subject.' },
   { id:'a7', title:'Monsoon Memories', category:'Landscapes & places', image:'/artworks/village-temple.webp', description:'A quiet village scene surrounded by monsoon greens.' },
-  { id:'a8', title:'Stories in Stone', category:'Landscapes & places', image:'/artworks/heritage-architecture.webp', description:'Architectural forms and heritage details in colour.' },
-  { id:'a9', title:'By the Backwaters', category:'Landscapes & places', image:'/artworks/backwater-landscape.webp', description:'A peaceful waterside landscape in blue and green.' },
-  { id:'a10', title:'Movement & Grace', category:'Traditional & devotional', image:'/artworks/devotional-dance.webp', description:'A devotional figure captured in a moment of movement.' },
 ];
 const categories = ['All artwork','Portraits & studies','Traditional & devotional','Landscapes & places','Illustrations & colour'];
 const imageRatios = [{value:'auto',label:'Original image ratio (recommended)'},{value:'9 / 16',label:'Portrait · 9:16'},{value:'4 / 5',label:'Portrait · 4:5'},{value:'1 / 1',label:'Square · 1:1'},{value:'4 / 3',label:'Landscape · 4:3'},{value:'16 / 9',label:'Wide · 16:9'}];
